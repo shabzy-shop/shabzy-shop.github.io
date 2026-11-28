@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909"><meta name="description" content="SHABZY — shisha rentals, drinks and accessories. Order or request a rental quote on WhatsApp.">
+<title>SHABZY | Shisha, Drinks & Accessories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement">SHABZY • Premium shisha rentals, drinks & accessories <span>Order directly on WhatsApp</span></div>
+<header class="site-header">
+<a class="brand" href="#home" aria-label="SHABZY home"><span class="brand-mark">S</span><span>SHABZY<small>THE GOOD VIBE, DELIVERED</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+<nav id="mainNav"><a href="#rentals">Shisha Rentage</a><a href="#drinks">Drinks</a><a href="#accessories">Accessories</a><a href="#about">About</a></nav>
+<button class="cart-open" id="cartOpen">Cart <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-copy"><p class="eyebrow">MAKE YOUR MOMENT</p><h1>Good times.<br><em>Better vibes.</em></h1><p>Bring the lounge experience to your space with SHABZY shisha rentals, refreshing drinks and must-have accessories.</p><div class="hero-actions"><a class="button gold" href="#rentals">Explore rentals</a><a class="button outline" href="#shop">Shop the collection</a></div><div class="hero-note">● Online service · Orders confirmed on WhatsApp</div></div>
+<div class="hero-art" aria-label="Decorative shisha-inspired illustration"><div class="halo"></div><div class="vase"><div class="stem"></div><div class="bowl"></div><div class="base"></div></div><div class="art-label">SHABZY<br><small>OWN YOUR VIBE</small></div></div>
+</section>
+<section class="trust-strip"><div><strong>01</strong><span>Curated essentials</span></div><div><strong>02</strong><span>Easy WhatsApp ordering</span></div><div><strong>03</strong><span>Personal rental quotes</span></div></section>
+<section class="section" id="rentals"><div class="section-heading"><div><p class="eyebrow">SET THE SCENE</p><h2>Shisha <em>rentage</em></h2></div><p>Hosting a night in or planning an event? Tell us what you have in mind and we’ll confirm availability and pricing personally.</p></div>
+<div class="rental-panel"><div class="rental-visual"><div class="rental-circle">S<span>SHABZY RENTALS</span></div></div><div class="rental-content"><p class="tag">MADE FOR YOUR MOMENT</p><h3>Your setup, your way.</h3><p>Rental packages are quoted individually. Share your date, location and preferred setup for a tailored response.</p><ul><li>Flexible rental requests</li><li>Availability confirmed directly</li><li>Pricing shared before confirmation</li></ul><button class="button gold" id="rentalOpen">Request a rental quote</button></div></div>
+</section>
+<section class="section shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">THE SHABZY EDIT</p><h2>Shop the <em>good stuff</em></h2></div><p>Browse our starter selection. Product availability and prices are confirmed on WhatsApp.</p></div>
+<div class="filters" role="tablist"><button class="filter active" data-category="all">All products</button><button class="filter" data-category="drinks" id="drinks">Drinks</button><button class="filter" data-category="accessories" id="accessories">Smoking accessories</button></div>
+<div class="product-grid" id="productGrid"></div>
+</section>
+<section class="about section" id="about"><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>We’re here for<br><em>the atmosphere.</em></h2></div><div><p>SHABZY makes it simple to arrange shisha rentals and find the drinks and accessories that complete your gathering. We’re an online business, so every order is handled personally through WhatsApp.</p><a class="text-link" href="#contact">Talk to SHABZY ↗</a></div></section>
+<section class="contact section" id="contact"><div><p class="eyebrow">LET’S MAKE IT HAPPEN</p><h2>Ready when<br><em>you are.</em></h2></div><div><p>Have a question, need a quote, or want to check what’s available? Message us and we’ll help you plan.</p><a class="button gold" href="https://wa.me/2348126981631" target="_blank" rel="noopener">Chat with us on WhatsApp</a><p class="contact-number">+234 812 698 1631</p></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>SHABZY<small>THE GOOD VIBE, DELIVERED</small></span></a><span>© <span id="year"></span> SHABZY. All rights reserved.</span><a href="#home">Back to top ↑</a></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your cart</h3></div><button class="icon-button" id="cartClose" aria-label="Close cart">✕</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><p class="muted">Prices and availability are confirmed by SHABZY on WhatsApp.</p><button class="button gold full" id="checkout">Send order on WhatsApp</button></div></aside>
+<div class="modal" id="rentalModal" role="dialog" aria-modal="true" aria-labelledby="rentalTitle"><div class="modal-card"><button class="icon-button modal-close" id="rentalClose" aria-label="Close">✕</button><p class="eyebrow">PERSONAL RENTAL QUOTE</p><h3 id="rentalTitle">Tell us about your setup</h3><form id="rentalForm"><label>Your name<input name="name" required placeholder="Name"></label><label>Event date<input name="date" type="date" required></label><label>Location<input name="location" required placeholder="Area / city"></label><label>What do you have in mind?<textarea name="details" rows="3" placeholder="Guests, preferred setup, duration…"></textarea></label><button class="button gold full" type="submit">Request quote on WhatsApp</button></form></div></div>
+<script src="script.js"></script>
+</body></html>
